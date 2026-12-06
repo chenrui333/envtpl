@@ -1,6 +1,6 @@
 module github.com/chenrui333/envtpl/v2
 
-go 1.25
+go 1.27.4
 
 require (
 	github.com/Masterminds/sprig/v3 v3.2.3
